@@ -2190,24 +2190,6 @@ Code Snippet Source: https://sqrtminusone.xyz/posts/2021-09-07-emms/
       (eww-follow-link link))))
 #+end_src
 
-*** ;;;; elfeed-reddit ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-
-#+begin_src emacs-lisp
-;; reddit show comments ;;;;
-(defun my/elfeed-reddit-show-commments (&optional link)
-  (interactive)
-  (let* ((entry (if (eq major-mode 'elfeed-show-mode)
-                    elfeed-show-entry
-                  (elfeed-search-selected :ignore-region)))
-         (link (if link link (elfeed-entry-link entry))))
-    (reddigg-view-comments link)))
-
-(set-popup-rules!
-  '(("^\\*\\(reddigg\\|reddigg-comments\\)"
-     :slot -1 :vslot 2 :size '(+popup-shrink-to-fit)
-     :select t :quit t)))
-#+end_src
-
 *** ;;;; elfeed-tag-star ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 #+begin_src emacs-lisp

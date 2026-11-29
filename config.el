@@ -1589,20 +1589,6 @@ link and copy to kill ring."
     (when link
       (eww-follow-link link))))
 
-;; reddit show comments ;;;;
-(defun my/elfeed-reddit-show-commments (&optional link)
-  (interactive)
-  (let* ((entry (if (eq major-mode 'elfeed-show-mode)
-                    elfeed-show-entry
-                  (elfeed-search-selected :ignore-region)))
-         (link (if link link (elfeed-entry-link entry))))
-    (reddigg-view-comments link)))
-
-(set-popup-rules!
-  '(("^\\*\\(reddigg\\|reddigg-comments\\)"
-     :slot -1 :vslot 2 :size '(+popup-shrink-to-fit)
-     :select t :quit t)))
-
 ;; define tag "star" ;;;;
 (defun elfeed-expose (function &rest args)
     "Return an interactive version of FUNCTION, exposing it to the user."

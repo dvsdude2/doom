@@ -96,7 +96,6 @@
 (package! rainbow-delimiters :pin "f40ece58df8b2f0fb6c8576b527755a552a5e763")
 (package! rainbow-mode)
 (package! ready-player)
-(package! reddigg)
 (package! saveplace-pdf-view)
 (package! spray)
 (package! substitute)
