@@ -771,7 +771,6 @@ If not in `dired', do nothing."
                                           (evil-snipe-enable-highlight)
                                           (evil-snipe-enable-incremental-highlight))))))
 (push '(?\[ "[[{(]") evil-snipe-aliases)
-(add-hook 'magit-mode-hook 'turn-off-evil-snipe-override-mode)
 
 ;; evil-easymotion
 (map! (:after evil-easymotion
