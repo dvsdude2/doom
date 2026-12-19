@@ -69,11 +69,12 @@
 (package! focus :pin "a58e29e70948512dbcdbb24745e3fb0a59984925")
 (package! flash)
 (package! greader)
-(package! hnreader)
+(package! hnreader :pin "a56f67a99a855ca656da1c1985e09f44509e4bbb")
 (package! hydra)
 (package! pretty-hydra)  ;; dependency
 (package! journalctl-mode)
 (package! key-chord)
+(package! literate-calc-mode)
 (package! markdown-mode)
 (package! monkeytype)
 (package! mpv)

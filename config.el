@@ -1107,6 +1107,9 @@ link and copy to kill ring."
 (use-package! journalctl-mode
   :defer t)
 
+(use-package literate-calc-mode
+  :defer t)
+
 (use-package! olivetti
   :defer t)
 
@@ -1283,6 +1286,8 @@ link and copy to kill ring."
 
 ;; (t) toogle
 (map! :leader
+      :desc "toggle literate-calc-mode"
+      :n "t =" #'literate-calc-mode
       :desc "center window toggle"
       :n "t C" #'centered-window-mode
       :desc "toggle eshell"
